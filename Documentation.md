@@ -15,8 +15,8 @@
 1. Navigate to a website and wait for the extension to detect Dark Pattern;
 1. The numbered list should change and you can navigate through the list with the arrow (The extension will focus the selected dark pattern of the list automatically).
 
-
-
+<br>
+<br>
 
 ## 🇮🇹 Italian guide
 ### Requisiti
