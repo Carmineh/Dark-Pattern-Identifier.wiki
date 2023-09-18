@@ -33,11 +33,3 @@
 1. Attivare lo switch in alto a destra per attivare l'estensione ;
 1. Navigare in un sito e attendere che l'estensione detecti i dark pattern all'interno della pagina;
 1. Una volta aggiornata la lista la si può navigare con le frecce poste vicino ai numeri (l'estensione navigerà e sposterà il focus sull'elemento rilevato in maniera automatica).
-
-
-## Example Images
-### Switch OFF
-![SwitchOFF](https://github.com/Carmineh/Dark-Pattern-Identifier/assets/45242806/70841d60-1c29-4825-b8e8-9e60373095a6)
-
-### Switch ON
-![SwitchON](https://github.com/Carmineh/Dark-Pattern-Identifier/assets/45242806/b83c69da-afc7-4326-aa2d-25b311d750f1)
