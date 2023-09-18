@@ -1,0 +1,1 @@
+Wanna contribute to the documentation with a new translation? Feel free to edit and open a new request
