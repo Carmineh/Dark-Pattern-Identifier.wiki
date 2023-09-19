@@ -7,6 +7,7 @@
     - NB: You will find two version of the extension: *Bait and Switch* and *Hidden Information*, both detect a different type of dark pattern.
 1. Extract the archive;
 1. Open Google Chrome (or any Chromium based browser) and go to *Settings -> Extensions* (on the left menù);
+1. Enable **developer mode** (Switch on the top right of the page);
 1. Click **Load Unpack** and select the extracted folder;
 1. The extension should appear in the list on the top right of the page.
 
@@ -26,6 +27,7 @@
     - NB: È possibile trovare l'estensione in due versione *Bait and Switch* e *Hidden Information*
 1. Estrai i file dall'archivio;
 1. Apri il browser chrome, vai in *impostazioni -> estensioni*;
+1. Attiva la **modalità sviluppatore** (Spunta in alto a destra);
 1. Clicca il tasto *Estensione non pacchettizzata* e seleziona la cartella contenente i file appena estratti.
 1. L'estensione dovrebbe comparire nella pagina appena aperta e in alto a destra nella lista delle estensioni.
 
